@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ملاحظات</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <!-- الشاشة الرئيسية -->
+  <div id="homeScreen">
+    <header>
+      <h1>ملاحظات</h1>
+      <input type="text" id="searchInput" placeholder="بحث بالعنوان">
+    </header>
+    <div id="notesList"></div>
+    <p id="emptyMessage" style="display:none;">لا توجد ملاحظات</p>
+    <button id="addBtn" class="fab">+</button>
+  </div>
+
+  <!-- شاشة المحرر -->
+  <div id="editorScreen" style="display:none;">
+    <header>
+      <button id="backBtn">رجوع</button>
+      <input type="text" id="titleInput" placeholder="العنوان">
+      <div class="editor-actions">
+        <button id="undoBtn" class="btn">تراجع</button>
+        <button id="redoBtn" class="btn">إعادة</button>
+      </div>
+    </header>
+    <div id="chunksContainer"></div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
